@@ -38,3 +38,20 @@ int main() {
     printf("Olá Mundo!");
     return 1;
 }
+
+# Repositório de Disciplinas
+
+Este repositório contém informações e recursos das disciplinas **TPPI**, **Programação** e **Matemática** do 1º Ano / 1º Semestre.
+
+## Disciplinas
+
+### TPPI
+- **Ano/Semestre**: 1º Ano / 1º Semestre
+- **Créditos**: 5 ECTS
+
+#### Docente
+- **Nome**: AAAA
+- **E-mail**: [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
+
+#### Objetivos
+Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação.
