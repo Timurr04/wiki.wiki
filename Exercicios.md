@@ -29,7 +29,7 @@ Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respei
 Esta disciplina pretende introduzir os conceitos e tecnologias de programação.
 
 #### Requisitos
-É necessário saber compilar e executar programas em C. Abaixo está um exemplo simples de código C:
+Saber compilar
 
 ```c
 #include <stdio.h>
