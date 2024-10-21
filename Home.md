@@ -61,4 +61,4 @@ Outra forma de criar links é através de referencias:
 
 ## Codigo
 
-Para escrever codigo n mersma linha basta usar print('ola')`, como se pode ver
+Para escrever codigo n mersma linha basta usar `print('ola')`, como se pode ver
