@@ -38,7 +38,7 @@ int main() {
     printf("Olá Mundo!");
     return 1;
 }
-
+```
 
 # Repositório de Disciplinas
 
