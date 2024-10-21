@@ -58,3 +58,7 @@ Outra forma de criar links é através de referencias:
 ## Imagens
  
 ![texto](https://th.bing.com/th/id/OIP.8HO-AJtYywqCB7xXZB5FOwHaEK?w=264&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7)
+
+## Codigo
+
+Para escrever codigo n mersma linha basta usar print('ola')`, como se pode ver
